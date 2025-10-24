@@ -24,7 +24,7 @@
     "airtap-manual": "^1.0.0",
     "airtap-sauce": "^1.1.0",
     "babel-minify": "^0.5.1",
-    "bowser": "^2.11.0",
+    "bowser": "^2.12.1",
     "browserify": "^17.0.0",
     "coveralls": "^3.1.1",
     "nyc": "^15.1.0",
